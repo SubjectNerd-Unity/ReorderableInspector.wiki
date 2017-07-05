@@ -1,4 +1,4 @@
-# Attribute Options
+# Reorderable Attribute Options
 
 Optional settings when using the `Reorderable` attribute that changes how the reorderable list is displayed.
 
