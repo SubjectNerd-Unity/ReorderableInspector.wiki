@@ -1,5 +1,3 @@
-# Custom inspectors
-
 Custom inspectors will not automatically draw arrays as ReorderableLists unless they inherit from `ReorderableArrayInspector`.
 
 The class contains helper functions that can handle default property drawing. Below is a template for a custom inspector.
